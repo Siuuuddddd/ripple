@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SpringNativeSettings">
+    <option name="linkedExternalProjectsSettings">
+      <NativeProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/notification-service/src/main/java/com/siddhesh/ripple/notification_service/NotificationServiceApplication.java" />
+        <option name="qualifiedMainClassName" value="com.siddhesh.ripple.notification_service.NotificationServiceApplication" />
+        <option name="runConfigurationName" value="NotificationServiceApplication" />
+        <option name="runConfigurationType" value="APPLICATION" />
+      </NativeProjectSettings>
+    </option>
+  </component>
+</project>
